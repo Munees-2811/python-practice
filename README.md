@@ -5,9 +5,18 @@
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Munees-2811/python-practice/tree/master/0412-fizz-buzz) |
 | [2413-smallest-even-multiple](https://github.com/Munees-2811/python-practice/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Munees-2811/python-practice/tree/master/2413-smallest-even-multiple) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Munees-2811/python-practice/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Munees-2811/python-practice/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
